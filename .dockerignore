@@ -1,7 +1,13 @@
-# Environment secrets & local Streamlit configuration
+# Environment secrets, private keys & local Streamlit configuration
 .env
 .env.*
 .streamlit/
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+*credentials*.toml
 
 # Virtual environments
 .venv/
