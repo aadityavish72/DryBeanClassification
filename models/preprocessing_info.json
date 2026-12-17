@@ -1,0 +1,221 @@
+{
+  "feature_columns": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "target_column": "Class",
+  "class_labels": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "row_counts": {
+    "raw_rows": 13611,
+    "duplicates_removed": 68,
+    "final_rows": 13543
+  },
+  "split_config": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "train_rows": 10834,
+    "test_rows": 2709
+  },
+  "class_distribution_percent": {
+    "train": {
+      "DERMASON": 26.19,
+      "SIRA": 19.47,
+      "SEKER": 14.96,
+      "HOROZ": 13.73,
+      "CALI": 12.04,
+      "BARBUNYA": 9.76,
+      "BOMBAY": 3.86
+    },
+    "test": {
+      "DERMASON": 26.17,
+      "SIRA": 19.45,
+      "SEKER": 14.99,
+      "HOROZ": 13.73,
+      "CALI": 12.03,
+      "BARBUNYA": 9.78,
+      "BOMBAY": 3.84
+    }
+  },
+  "scaling_policy": {
+    "scaled_with_StandardScaler": [
+      "Logistic Regression",
+      "K-Nearest Neighbors"
+    ],
+    "unscaled_passthrough": [
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting"
+    ]
+  },
+  "training_scaler_params": {
+    "Area": {
+      "mean": 53017.52021414067,
+      "std": 29354.510081558277
+    },
+    "Perimeter": {
+      "mean": 854.6360145837178,
+      "std": 214.47401285764565
+    },
+    "MajorAxisLength": {
+      "mean": 319.7863809402062,
+      "std": 85.7177219914726
+    },
+    "MinorAxisLength": {
+      "mean": 202.32386307510285,
+      "std": 45.04625178318017
+    },
+    "AspectRation": {
+      "mean": 1.58085181335819,
+      "std": 0.24518686775936238
+    },
+    "Eccentricity": {
+      "mean": 0.7502356399506657,
+      "std": 0.09188780639364161
+    },
+    "ConvexArea": {
+      "mean": 53736.11980801181,
+      "std": 29801.67639515992
+    },
+    "EquivDiameter": {
+      "mean": 252.96427320810997,
+      "std": 59.27123906864489
+    },
+    "Extent": {
+      "mean": 0.7498594738142713,
+      "std": 0.04872359378888949
+    },
+    "Solidity": {
+      "mean": 0.9871524954844468,
+      "std": 0.004664544870661554
+    },
+    "roundness": {
+      "mean": 0.8738665781273554,
+      "std": 0.05916404433558045
+    },
+    "Compactness": {
+      "mean": 0.8004023274848187,
+      "std": 0.06145941581241032
+    },
+    "ShapeFactor1": {
+      "mean": 0.006562432453458577,
+      "std": 0.0011288374862902693
+    },
+    "ShapeFactor2": {
+      "mean": 0.001720076022263079,
+      "std": 0.000596062839484716
+    },
+    "ShapeFactor3": {
+      "mean": 0.6444211456351177,
+      "std": 0.09864888318441113
+    },
+    "ShapeFactor4": {
+      "mean": 0.9950664926246133,
+      "std": 0.0043643268132795635
+    }
+  },
+  "training_feature_bounds": {
+    "Area": {
+      "min": 20420.0,
+      "max": 248424.0,
+      "median": 44606.5
+    },
+    "Perimeter": {
+      "min": 524.736,
+      "max": 1895.94,
+      "median": 793.8805
+    },
+    "MajorAxisLength": {
+      "min": 183.6011650038393,
+      "max": 726.3734931585373,
+      "median": 296.5229371566992
+    },
+    "MinorAxisLength": {
+      "min": 122.51265345074418,
+      "max": 460.1984968278401,
+      "median": 192.5340470079019
+    },
+    "AspectRation": {
+      "min": 1.0248675960667681,
+      "max": 2.430306446836626,
+      "median": 1.5495982055140667
+    },
+    "Eccentricity": {
+      "min": 0.21895126335356507,
+      "max": 0.9114229684680053,
+      "median": 0.7639051195387736
+    },
+    "ConvexArea": {
+      "min": 20684.0,
+      "max": 251082.0,
+      "median": 45131.5
+    },
+    "EquivDiameter": {
+      "min": 161.24376423134018,
+      "max": 562.4084464704349,
+      "median": 238.3165117033334
+    },
+    "Extent": {
+      "min": 0.55531471681117,
+      "max": 0.8661946405648266,
+      "median": 0.7595732197928033
+    },
+    "Solidity": {
+      "min": 0.9192461570857022,
+      "max": 0.9946774999456888,
+      "median": 0.9882816799147307
+    },
+    "roundness": {
+      "min": 0.4896182562412148,
+      "max": 0.9906853996160323,
+      "median": 0.8834941357930686
+    },
+    "Compactness": {
+      "min": 0.6405767589768725,
+      "max": 0.9873029693778109,
+      "median": 0.8015745417598961
+    },
+    "ShapeFactor1": {
+      "min": 0.0027780126683855494,
+      "max": 0.010451169324378654,
+      "median": 0.006641415676328075
+    },
+    "ShapeFactor2": {
+      "min": 0.0005669885118613251,
+      "max": 0.0036649719644516834,
+      "median": 0.0016984599060129307
+    },
+    "ShapeFactor3": {
+      "min": 0.41033858414131424,
+      "max": 0.9747671533422431,
+      "median": 0.6425217459984554
+    },
+    "ShapeFactor4": {
+      "min": 0.9476874027098624,
+      "max": 0.9997325300471389,
+      "median": 0.9963722808659179
+    }
+  }
+}

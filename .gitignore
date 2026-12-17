@@ -1,0 +1,50 @@
+# Environment secrets & local Streamlit credentials
+.env
+.env.*
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter / IDE / OS temporary files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# Raw & processed dataset files
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+
+# Trained model binaries and large artifacts (including models/trained/)
+models/**/*.joblib
+models/**/*.pkl
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Generated plot images
+reports/figures/*.png
+reports/figures/*.jpg
+reports/figures/*.jpeg
+reports/figures/*.pdf
+!reports/figures/.gitkeep

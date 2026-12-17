@@ -1,0 +1,83 @@
+{
+  "train_rows": 10834,
+  "held_out_test_rows_untouched": 2709,
+  "cv_folds": 5,
+  "random_state": 42,
+  "models": [
+    {
+      "Model": "Logistic Regression",
+      "CV Fold Accuracies": [
+        0.9247808029533918,
+        0.9224734656206738,
+        0.9210890632210429,
+        0.9233964005537609,
+        0.9298245614035088
+      ],
+      "CV Accuracy Mean": 0.9243128587504756,
+      "CV Accuracy Std": 0.0030071234840083902,
+      "Train Accuracy": 0.9259737862285398,
+      "Elapsed Time (s)": 2.531137299999955,
+      "Artifact Path": "E:\\DryBeanClassification\\models\\trained\\logistic_regression.joblib"
+    },
+    {
+      "Model": "K-Nearest Neighbors",
+      "CV Fold Accuracies": [
+        0.9266266728195662,
+        0.9192431933548685,
+        0.9220119981541302,
+        0.9187817258883249,
+        0.9335180055401662
+      ],
+      "CV Accuracy Mean": 0.9240363191514112,
+      "CV Accuracy Std": 0.005500817933049852,
+      "Train Accuracy": 1.0,
+      "Elapsed Time (s)": 1.4531938000000082,
+      "Artifact Path": "E:\\DryBeanClassification\\models\\trained\\k_nearest_neighbors.joblib"
+    },
+    {
+      "Model": "Decision Tree",
+      "CV Fold Accuracies": [
+        0.9113982464236271,
+        0.9072450392247347,
+        0.9053991693585602,
+        0.9003230272265805,
+        0.9164358264081256
+      ],
+      "CV Accuracy Mean": 0.9081602617283255,
+      "CV Accuracy Std": 0.005456244561919106,
+      "Train Accuracy": 0.9570795643345025,
+      "Elapsed Time (s)": 2.8913188999999875,
+      "Artifact Path": "E:\\DryBeanClassification\\models\\trained\\decision_tree.joblib"
+    },
+    {
+      "Model": "Random Forest",
+      "CV Fold Accuracies": [
+        0.930318412551915,
+        0.9173973234886941,
+        0.9201661282879557,
+        0.9224734656206738,
+        0.9316712834718375
+      ],
+      "CV Accuracy Mean": 0.9244053226842152,
+      "CV Accuracy Std": 0.005631584351111442,
+      "Train Accuracy": 0.9886468525013845,
+      "Elapsed Time (s)": 29.315410000000156,
+      "Artifact Path": "E:\\DryBeanClassification\\models\\trained\\random_forest.joblib"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV Fold Accuracies": [
+        0.9349330872173511,
+        0.9229349330872173,
+        0.9210890632210429,
+        0.9229349330872173,
+        0.9339796860572483
+      ],
+      "CV Accuracy Mean": 0.9271743405340155,
+      "CV Accuracy Std": 0.0059914377032974685,
+      "Train Accuracy": 0.9649252353701311,
+      "Elapsed Time (s)": 202.4393114000004,
+      "Artifact Path": "E:\\DryBeanClassification\\models\\trained\\gradient_boosting.joblib"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Git metadata & documentation
+.git/
+.gitignore
+README.md
+
+# Python caches, test caches & IDE metadata
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
+
+# Notebooks & automated tests (not needed in runtime container)
+notebooks/
+tests/
+
+# Raw dataset archives and deduplicated training copy
+data/raw/
+data/processed/dry_bean_deduplicated.csv
+
+# Training-only artifacts and unused model binaries
+models/best_model.joblib
+models/model_metadata.json
+models/preprocessing_info.json
+models/scaled_preprocessor.joblib
+models/trained/
+
+# Training-only summaries and duplicate figure sets
+reports/cv_training_summary.json
+reports/figures/07_*.png
+reports/figures/08_*.png
+reports/figures/09_*.png
+reports/figures/10_*.png

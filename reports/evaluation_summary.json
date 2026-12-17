@@ -1,0 +1,187 @@
+{
+  "deduplicated_rows": 13543,
+  "train_rows": 10834,
+  "test_rows": 2709,
+  "cv_folds": 5,
+  "best_model_name": "Gradient Boosting",
+  "models": [
+    {
+      "Model": "Gradient Boosting",
+      "Train Accuracy": 0.9649252353701311,
+      "CV Accuracy Mean": 0.9271743405340155,
+      "CV Accuracy Std": 0.0059914377032974685,
+      "CV F1 Macro Mean": 0.9384568854622269,
+      "CV F1 Macro Std": 0.006221905017816846,
+      "Test Accuracy": 0.9195275009228497,
+      "Test Precision (Macro)": 0.9320932649448427,
+      "Test Recall (Macro)": 0.9288040154624896,
+      "Test F1 (Macro)": 0.9303408176082952,
+      "Test Precision (Weighted)": 0.919686909281572,
+      "Test Recall (Weighted)": 0.9195275009228497,
+      "Test F1 (Weighted)": 0.9195241808539413,
+      "Fit+CV Time (s)": 233.95636250000007
+    },
+    {
+      "Model": "Logistic Regression",
+      "Train Accuracy": 0.9259737862285398,
+      "CV Accuracy Mean": 0.9243128587504756,
+      "CV Accuracy Std": 0.0030071234840083902,
+      "CV F1 Macro Mean": 0.936470344423648,
+      "CV F1 Macro Std": 0.0037098258320064957,
+      "Test Accuracy": 0.9191583610188261,
+      "Test Precision (Macro)": 0.9307249956317589,
+      "Test Recall (Macro)": 0.9300490838251013,
+      "Test F1 (Macro)": 0.9302365421734592,
+      "Test Precision (Weighted)": 0.9197258462143663,
+      "Test Recall (Weighted)": 0.9191583610188261,
+      "Test F1 (Weighted)": 0.9192902192227252,
+      "Fit+CV Time (s)": 1.7680704999997943
+    },
+    {
+      "Model": "Random Forest",
+      "Train Accuracy": 0.9886468525013845,
+      "CV Accuracy Mean": 0.9244053226842152,
+      "CV Accuracy Std": 0.005631584351111442,
+      "CV F1 Macro Mean": 0.9354698273592149,
+      "CV F1 Macro Std": 0.005441610078442872,
+      "Test Accuracy": 0.9162052417866371,
+      "Test Precision (Macro)": 0.9295773573341312,
+      "Test Recall (Macro)": 0.9265044601316532,
+      "Test F1 (Macro)": 0.9278442891304958,
+      "Test Precision (Weighted)": 0.9162736303150273,
+      "Test Recall (Weighted)": 0.9162052417866371,
+      "Test F1 (Weighted)": 0.9160720324357642,
+      "Fit+CV Time (s)": 15.466848600000048
+    },
+    {
+      "Model": "K-Nearest Neighbors",
+      "Train Accuracy": 1.0,
+      "CV Accuracy Mean": 0.9240363191514112,
+      "CV Accuracy Std": 0.005500817933049852,
+      "CV F1 Macro Mean": 0.9366554981567777,
+      "CV F1 Macro Std": 0.005305166204474808,
+      "Test Accuracy": 0.9136212624584718,
+      "Test Precision (Macro)": 0.9268499929024889,
+      "Test Recall (Macro)": 0.923723227067905,
+      "Test F1 (Macro)": 0.9250422350901673,
+      "Test Precision (Weighted)": 0.9144004597560045,
+      "Test Recall (Weighted)": 0.9136212624584718,
+      "Test F1 (Weighted)": 0.9138032741257271,
+      "Fit+CV Time (s)": 0.988799299999755
+    },
+    {
+      "Model": "Decision Tree",
+      "Train Accuracy": 0.9570795643345025,
+      "CV Accuracy Mean": 0.9081602617283255,
+      "CV Accuracy Std": 0.005456244561919106,
+      "CV F1 Macro Mean": 0.9212837605047556,
+      "CV F1 Macro Std": 0.004176415808301525,
+      "Test Accuracy": 0.9073458840900701,
+      "Test Precision (Macro)": 0.9210748669106884,
+      "Test Recall (Macro)": 0.9206228055593791,
+      "Test F1 (Macro)": 0.9207569259693514,
+      "Test Precision (Weighted)": 0.9072107318604108,
+      "Test Recall (Weighted)": 0.9073458840900701,
+      "Test F1 (Weighted)": 0.9071739447323527,
+      "Fit+CV Time (s)": 1.2681616999998369
+    }
+  ],
+  "feature_importance": [
+    {
+      "Feature": "Eccentricity",
+      "Permutation Importance (Macro F1 Drop)": 0.23849519938501781,
+      "Permutation Std": 0.006753190770016648,
+      "Native Impurity Importance": 0.024223615096011397
+    },
+    {
+      "Feature": "ShapeFactor3",
+      "Permutation Importance (Macro F1 Drop)": 0.18270761209938485,
+      "Permutation Std": 0.005817274045047942,
+      "Native Impurity Importance": 0.1136376003384751
+    },
+    {
+      "Feature": "AspectRation",
+      "Permutation Importance (Macro F1 Drop)": 0.1685100541304799,
+      "Permutation Std": 0.006686252755878364,
+      "Native Impurity Importance": 0.010431909945862596
+    },
+    {
+      "Feature": "roundness",
+      "Permutation Importance (Macro F1 Drop)": 0.10476170705564643,
+      "Permutation Std": 0.003299946710276078,
+      "Native Impurity Importance": 0.07152510253065775
+    },
+    {
+      "Feature": "ShapeFactor4",
+      "Permutation Importance (Macro F1 Drop)": 0.06641143822621808,
+      "Permutation Std": 0.004044977471715002,
+      "Native Impurity Importance": 0.02321013351053953
+    },
+    {
+      "Feature": "ShapeFactor1",
+      "Permutation Importance (Macro F1 Drop)": 0.06573152236393967,
+      "Permutation Std": 0.003990543217953798,
+      "Native Impurity Importance": 0.1213349775873463
+    },
+    {
+      "Feature": "ConvexArea",
+      "Permutation Importance (Macro F1 Drop)": 0.03871613668847781,
+      "Permutation Std": 0.004504201091281222,
+      "Native Impurity Importance": 0.08559153736640468
+    },
+    {
+      "Feature": "Compactness",
+      "Permutation Importance (Macro F1 Drop)": 0.012958792158781995,
+      "Permutation Std": 0.001908818623778604,
+      "Native Impurity Importance": 0.19383739557621585
+    },
+    {
+      "Feature": "ShapeFactor2",
+      "Permutation Importance (Macro F1 Drop)": 0.011719646385292992,
+      "Permutation Std": 0.0027226979393503033,
+      "Native Impurity Importance": 0.030429692412419922
+    },
+    {
+      "Feature": "Perimeter",
+      "Permutation Importance (Macro F1 Drop)": 0.0075396973414920245,
+      "Permutation Std": 0.002350375667533523,
+      "Native Impurity Importance": 0.038168382621948424
+    },
+    {
+      "Feature": "MinorAxisLength",
+      "Permutation Importance (Macro F1 Drop)": 0.006864950492415955,
+      "Permutation Std": 0.0018348505015606043,
+      "Native Impurity Importance": 0.050816766734947026
+    },
+    {
+      "Feature": "Solidity",
+      "Permutation Importance (Macro F1 Drop)": 0.005844237651375828,
+      "Permutation Std": 0.0021828183234410417,
+      "Native Impurity Importance": 0.01382374425009886
+    },
+    {
+      "Feature": "MajorAxisLength",
+      "Permutation Importance (Macro F1 Drop)": 0.005609754203313544,
+      "Permutation Std": 0.0010022191115314578,
+      "Native Impurity Importance": 0.0884713999415187
+    },
+    {
+      "Feature": "Extent",
+      "Permutation Importance (Macro F1 Drop)": 0.00282272756708839,
+      "Permutation Std": 0.0014776942124338816,
+      "Native Impurity Importance": 0.0032139859616868733
+    },
+    {
+      "Feature": "Area",
+      "Permutation Importance (Macro F1 Drop)": 0.002507273264016352,
+      "Permutation Std": 0.0017059078417304818,
+      "Native Impurity Importance": 0.048816176868657246
+    },
+    {
+      "Feature": "EquivDiameter",
+      "Permutation Importance (Macro F1 Drop)": 0.0023623711431659533,
+      "Permutation Std": 0.0015119917779464257,
+      "Native Impurity Importance": 0.08246757925720977
+    }
+  ]
+}
