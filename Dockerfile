@@ -14,9 +14,9 @@ WORKDIR /app
 # Create a non-root user for running the Streamlit web server
 RUN useradd --create-home --shell /bin/bash appuser
 
-# Install Python dependencies first to leverage Docker layer caching
-COPY requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt
+# Install runtime Python dependencies first to leverage Docker layer caching
+COPY requirements-docker.txt ./
+RUN pip install --no-cache-dir -r requirements-docker.txt
 
 # Copy only runtime code, saved pipeline artifacts, and dashboard data/figures
 COPY --chown=appuser:appuser app.py ./

@@ -1,0 +1,52 @@
+warning: in the working copy of '.dockerignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Dockerfile', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/predict.py', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/.dockerignore b/.dockerignore[m
+[1mindex 51b1529..f70543f 100644[m
+[1m--- a/.dockerignore[m
+[1m+++ b/.dockerignore[m
+[36m@@ -1,3 +1,8 @@[m
+[32m+[m[32m# Environment secrets & local Streamlit configuration[m
+[32m+[m[32m.env[m
+[32m+[m[32m.env.*[m
+[32m+[m[32m.streamlit/[m
+[32m+[m
+ # Virtual environments[m
+ .venv/[m
+ venv/[m
+[1mdiff --git a/Dockerfile b/Dockerfile[m
+[1mindex 83cd671..582f236 100644[m
+[1m--- a/Dockerfile[m
+[1m+++ b/Dockerfile[m
+[36m@@ -14,9 +14,9 @@[m [mWORKDIR /app[m
+ # Create a non-root user for running the Streamlit web server[m
+ RUN useradd --create-home --shell /bin/bash appuser[m
+ [m
+[31m-# Install Python dependencies first to leverage Docker layer caching[m
+[31m-COPY requirements.txt ./[m
+[31m-RUN pip install --no-cache-dir -r requirements.txt[m
+[32m+[m[32m# Install runtime Python dependencies first to leverage Docker layer caching[m
+[32m+[m[32mCOPY requirements-docker.txt ./[m
+[32m+[m[32mRUN pip install --no-cache-dir -r requirements-docker.txt[m
+ [m
+ # Copy only runtime code, saved pipeline artifacts, and dashboard data/figures[m
+ COPY --chown=appuser:appuser app.py ./[m
+[1mdiff --git a/src/predict.py b/src/predict.py[m
+[1mindex dde51dc..26b693c 100644[m
+[1m--- a/src/predict.py[m
+[1m+++ b/src/predict.py[m
+[36m@@ -1,9 +1,10 @@[m
+ """Milestone 7: Validation and Inference Helpers for Dry Bean Classification.[m
+ [m
+[31m-Loads the serialized ``best_model.joblib`` pipeline and ``model_metadata.json``[m
+[31m-(without retraining), strictly validates user inputs (missing, non-numeric,[m
+[31m-non-finite, geometric, and out-of-range checks), preserves exact training feature[m
+[31m-ordering, and computes class predictions and probabilities for all seven varieties.[m
+[32m+[m[32mLoads the serialized ``selected_model.joblib`` pipeline and[m
+[32m+[m[32m``selected_model_metadata.json`` (without retraining), strictly validates user[m
+[32m+[m[32minputs (missing, non-numeric, non-finite, geometric, and out-of-range checks),[m
+[32m+[m[32mpreserves exact training feature ordering, and computes class predictions and[m
+[32m+[m[32mprobabilities for all seven varieties (when supported).[m
+ """[m
+ [m
+ from __future__ import annotations[m

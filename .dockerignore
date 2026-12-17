@@ -1,3 +1,8 @@
+# Environment secrets & local Streamlit configuration
+.env
+.env.*
+.streamlit/
+
 # Virtual environments
 .venv/
 venv/

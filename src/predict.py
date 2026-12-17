@@ -1,9 +1,10 @@
 """Milestone 7: Validation and Inference Helpers for Dry Bean Classification.
 
-Loads the serialized ``best_model.joblib`` pipeline and ``model_metadata.json``
-(without retraining), strictly validates user inputs (missing, non-numeric,
-non-finite, geometric, and out-of-range checks), preserves exact training feature
-ordering, and computes class predictions and probabilities for all seven varieties.
+Loads the serialized ``selected_model.joblib`` pipeline and
+``selected_model_metadata.json`` (without retraining), strictly validates user
+inputs (missing, non-numeric, non-finite, geometric, and out-of-range checks),
+preserves exact training feature ordering, and computes class predictions and
+probabilities for all seven varieties (when supported).
 """
 
 from __future__ import annotations
